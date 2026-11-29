@@ -17,10 +17,10 @@ li{margin:.25em 0}
 <p class="upd"><strong>Last updated:</strong> November 29, 2026</p>
 
 <h2>Our promise</h2>
-<p>Invoices contain names, addresses, amounts and bank details. That is why <strong>your invoices, customers and receipts stay on your device.</strong> E-Rechnung is an app for writing and checking German e-invoices (ZUGFeRD and XRechnung), made by a sole trader in Sweden. There is no account and no server of ours. We show no ads, the app contains no analytics or tracking tools, and your invoices, customers and receipts never reach us. Only to check your Pro purchase does the app use the RevenueCat service (see “Purchases”); RevenueCat receives no invoice data.</p>
+<p>Invoices contain names, addresses, amounts and bank details. That is why <strong>your invoices, customers and receipts stay on your device</strong>, and, only if you turn on iCloud sync, in your own private iCloud database. E-Rechnung is an app for writing and checking German e-invoices (ZUGFeRD and XRechnung), made by a sole trader in Sweden. There is no account and no server of ours. We show no ads, the app contains no analytics or tracking tools, and your invoices, customers and receipts never reach us. Only to check your Pro purchase does the app use the RevenueCat service (see “Purchases”); RevenueCat receives no invoice data.</p>
 
 <h2>Data stored on your device</h2>
-<p>Only on your device, in the app's private storage:</p>
+<p>On your device, in the app's private storage (and in your iCloud if you turn on iCloud sync, see below):</p>
 <ul>
 <li><strong>Your business</strong> (or several, if you add more): name, address, contact details, tax number (Steuernummer), VAT ID (USt-IdNr.), bank details, your VAT choice and the number series.</li>
 <li><strong>Your logo and the colour of your invoices</strong>, if you choose them. The logo is made smaller and saved as a picture file.</li>
@@ -29,7 +29,11 @@ li{margin:.25em 0}
 <li><strong>Expenses</strong> you enter yourself or take over from received e-invoices, and the <strong>photos of receipts</strong> you take or pick for an expense.</li>
 <li><strong>Closed periods</strong> and a <strong>log</strong>: when documents were locked, cancelled and marked as paid or open, and when periods were closed or reopened, with checksums of the files.</li>
 </ul>
-<p>This data is part of your normal device backup (iCloud Backup or a backup on your computer) if you have turned it on. If you delete the app, the data is deleted. So keep invoices you must retain as files as well (see the Terms of Use).</p>
+<p>This data is part of your normal device backup (iCloud Backup or a backup on your computer) if you have turned it on. If you delete the app, the data on the device is deleted; if iCloud sync was on, it stays in your iCloud. So keep invoices you must retain as files as well (see the Terms of Use).</p>
+
+<h2>iCloud sync (only if you turn it on)</h2>
+<p>Under “More” › “iCloud sync” you can keep your data the same on your devices with the same Apple ID (iPhone, iPad, Mac). Sync is off until you turn it on. When it is on, the app transfers your businesses, documents with their PDF and XML files, customers, items, recurring invoices, expenses, receipt photos, logos, closed periods and the log to your <strong>private iCloud database</strong> at Apple (CloudKit). This database belongs to your Apple ID; we have no access to it and cannot read the data. The app stores the content of each entry in encrypted fields that iCloud encrypts and decrypts on your devices; Apple encrypts the files and photos like your other iCloud data, end to end only if you have turned on Advanced Data Protection for iCloud. Apple's terms and privacy policy for iCloud apply.</p>
+<p>If you turn sync off, the data stays on the device as it is. What is already in iCloud stays there until you delete it (Settings › your name › iCloud › Manage Storage). If you restore a backup while sync is on, the app first asks whether to merge the backup with iCloud or to turn sync off; it deletes nothing in iCloud.</p>
 
 <h2>Received files</h2>
 <p>When you open an e-invoice (PDF or XML) from Mail, Files or another app, E-Rechnung reads it on the device. The copy that iOS hands to the app for this is deleted after reading. A received invoice is only saved if you take it over as an expense.</p>
@@ -40,6 +44,7 @@ li{margin:.25em 0}
 <h2>When data leaves your device</h2>
 <ul>
 <li><strong>When you share:</strong> PDF, XML, the DATEV file and the adviser package (a ZIP with your invoices, expenses and receipt photos for one year and the log) are created on the device and handed to the share sheet. You decide where to send them; the recipient's terms apply.</li>
+<li><strong>iCloud sync:</strong> only if you turn it on, to your own private iCloud database (see above).</li>
 <li><strong>Backup:</strong> “Make backup” writes all of the app's data into one file, encrypted with a password you choose (AES-256). The file is handed to the share sheet; you decide where to keep it. We do not know your password and cannot open a backup without it.</li>
 <li><strong>Purchases:</strong> Pro is bought through Apple (in-app purchase). Apple handles the payment; we never see your card number, bank details or billing address. Apple does not give us names or contact details, only aggregated sales figures. Apple's privacy policy: <a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></li>
 <li><strong>Checking and restoring Pro:</strong> for this the app uses <strong>RevenueCat</strong> (RevenueCat, Inc., USA), a service that processes this data on our behalf. The app contacts RevenueCat when it starts and when you view, buy or restore Pro. RevenueCat receives:
@@ -57,13 +62,13 @@ li{margin:.25em 0}
 
 <h2>What the app does not do</h2>
 <ul>
-<li>No account, no sign-in, no server of ours. The app makes no network connections of its own except to Apple and RevenueCat for purchases.</li>
+<li>No account, no sign-in, no server of ours. The app makes no network connections of its own except to Apple and RevenueCat for purchases and, if you turn on iCloud sync, to your iCloud.</li>
 <li>No analytics, advertising or tracking tools, no advertising identifier. RevenueCat is not an analytics tool, but it is a third party that receives the purchase data described above.</li>
 <li>No access to location, microphone or contacts. The camera only when you photograph a receipt; of your photos only the picture you pick.</li>
 </ul>
 
 <h2>Legal basis and your rights (GDPR)</h2>
-<p>The app processes the data in it for you, on your device; we do not receive it. We process the purchase data at RevenueCat to perform the contract when you buy Pro (Art. 6(1)(b) GDPR). The transfer to the USA is based on the European Commission's standard contractual clauses. If you email us, we process your email on the basis of our legitimate interest in replying to you (Art. 6(1)(f) GDPR).</p>
+<p>The app processes the data in it for you, on your device; we do not receive it. With iCloud sync, Apple stores it for you under your iCloud agreement; we do not receive it then either. We process the purchase data at RevenueCat to perform the contract when you buy Pro (Art. 6(1)(b) GDPR). The transfer to the USA is based on the European Commission's standard contractual clauses. If you email us, we process your email on the basis of our legitimate interest in replying to you (Art. 6(1)(f) GDPR).</p>
 <p>You have the right to access, rectification, erasure, restriction of processing, data portability and to object. To use these rights, write to the address below. You can also complain to a supervisory authority: in Sweden the Integritetsskyddsmyndigheten (IMY), in Germany the data protection authority of your federal state.</p>
 
 <h2>Changes</h2>
