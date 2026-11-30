@@ -14,28 +14,39 @@ li{margin:.25em 0}
 .nav a{margin-right:16px;text-decoration:none}
 .foot{color:var(--muted);font-size:13px;text-align:center;margin-top:26px}
 </style></head><body><div class="wrap"><div class="nav"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="../privacy.html">Deutsch</a></div><div class="card"><h1>Privacy Policy for E-Rechnung (Android)</h1>
-<p class="upd"><strong>Last updated:</strong> 24 November 2026</p>
+<p class="upd"><strong>Last updated:</strong> 30 November 2026</p>
 
 <h2>Our promise</h2>
-<p>Invoices contain names, addresses, amounts and bank details. That is why <strong>your invoices, customers and receipts stay on your device.</strong> E-Rechnung is an app for writing and checking German e-invoices (ZUGFeRD and XRechnung), made by a sole trader in Sweden. There is no account and no server of ours. We show no ads, the app contains no analytics or tracking tools, and your invoices, customers and receipts never reach us. Only to check your Pro purchase does the app use the RevenueCat service (see “Purchases”); RevenueCat receives no invoice data.</p>
+<p>Invoices contain names, addresses, amounts and bank details. That is why <strong>your invoices, customers and receipts stay on your device.</strong> E-Rechnung is an app for writing and checking German e-invoices (ZUGFeRD and XRechnung), made by a sole trader in Sweden. There is no account and no server of ours. We show no ads, we have built in no analytics or tracking tools of our own, and your invoices, customers and receipts never reach us. Only to check your Pro purchase does the app use the RevenueCat service (see “Purchases”); RevenueCat receives no invoice data. The app reads receipt photos on the device with Google's ML Kit text recognition, which sends Google usage and diagnostic data, but neither the photo nor its text (see “Receipt photos and the camera”).</p>
 
 <h2>Data stored on your device</h2>
 <p>Only on your device, in the app's private storage:</p>
 <ul>
-<li><strong>Your business:</strong> name, address, contact details, tax number (Steuernummer), VAT ID (USt-IdNr.), bank details, your VAT choice and the number series.</li>
-<li><strong>Invoices, quotes, credit notes and reminders</strong> with customers, line items, amounts, dates and payment status.</li>
+<li><strong>Your business</strong> (or several, if you add more): name, address, contact details, tax number (Steuernummer), VAT ID (USt-IdNr.), bank details, your VAT choice and the number series.</li>
+<li><strong>Your logo and the colour of your invoices</strong>, if you choose them. The logo is made smaller and saved as a picture file.</li>
+<li><strong>Invoices, quotes, receipts (Quittungen), credit notes and reminders</strong> with customers, line items, amounts, dates and payment status.</li>
 <li><strong>Customers</strong> you add under “More” or that are saved when you lock an invoice, and your <strong>items and services</strong> with prices.</li>
-<li><strong>Expenses</strong> you enter yourself or take over from received e-invoices.</li>
+<li><strong>Expenses</strong> you enter yourself or take over from received e-invoices, and the <strong>photos of receipts</strong> you take or choose for an expense.</li>
+<li><strong>Closed periods</strong> and a <strong>log</strong>: when documents were locked, cancelled and marked paid or open, when periods were closed or reopened and when counter-entries were made, with checksums of the files.</li>
 </ul>
-<p>If you have turned on your Android device's backup (Google backup, or the move to a new device), the data you have entered is part of it. Android makes this backup, not we, and we have no access to it. If you delete the app, the data on the device is deleted. So keep invoices you must retain as files as well (see the terms of use).</p>
+<p>If you have turned on your Android device's backup (Google backup, or the move to a new device), the data you have entered is part of it; logos and receipt photos are not (they are in the app's own backup, see below). Android makes this backup, not we, and we have no access to it. If you delete the app, the data on the device is deleted. So keep invoices you must retain as files as well (see the terms of use).</p>
 
 <h2>Received files</h2>
 <p>When you open an e-invoice (PDF or XML) from an email, from your files or from another app, E-Rechnung reads it on the device and does not keep it. A received invoice is stored only when you take it over as an expense.</p>
+<p><strong>Customers and items from a CSV file:</strong> when you import customers or items from a file (for example from lexoffice, sevDesk or Excel), the app reads the file on the device and takes over the entries you confirm. The file itself is not saved and not passed on.</p>
+<p><strong>Logo:</strong> of your photos or files, the app sees only the picture you choose in Android's picker.</p>
 <p><strong>CSV import:</strong> when you import hours (for example from ClockFox) or business trips (from Körlogg) as a CSV file, the app reads the file on the device and turns it into invoice line items. The file itself is not saved and not passed on.</p>
+
+<h2>Receipt photos and the camera</h2>
+<p><strong>Camera:</strong> when you tap “Photograph receipt”, Android opens your device's camera app; it takes the photo and hands it to E-Rechnung. The app itself has no permission to use the camera. <strong>Photos:</strong> with “Choose a photo” the app sees only the picture you choose in Android's photo picker; it needs no permission for your photos.</p>
+<p><strong>Text recognition on the device:</strong> the app reads the amount, date, VAT rate and supplier on the device with Google's <strong>ML Kit</strong> (text recognition with the Latin model that is part of the app; nothing is downloaded). The photo and the recognised text are not sent for this. The photo stays in the app with the expense; the app takes over what it found only when you tap “Take over”.</p>
+<p><strong>What ML Kit sends to Google:</strong> according to Google's own description (<a href="https://developers.google.com/ml-kit/android-data-disclosure">“ML Kit Android data disclosure”</a>, as of 14 May 2025), ML Kit sends for diagnostics and usage analytics: device information (manufacturer, model, Android version and build, available machine-learning hardware accelerators), app information (package name and version), a per-installation identifier, performance metrics (such as latency), the API configuration (such as image format and resolution), the size of input and output, the feature version, the event type (such as initialisation or detection) and error codes. ML Kit encrypts this data in transit (HTTPS), and according to that page Google does not transfer it to third parties. We do not receive this data. Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></p>
 
 <h2>When data leaves your device</h2>
 <ul>
-<li><strong>When you share:</strong> PDF, XML, the DATEV file and the adviser package (a ZIP with your invoices and expenses for one year) are created on the device and handed to the share sheet. You decide where to send them; the recipient's terms apply.</li>
+<li><strong>When you share:</strong> PDF, XML, the DATEV file and the adviser package (a ZIP with your invoices, expenses and receipt photos for one year and the log) are created on the device and handed to the share sheet. You decide where to send them; the recipient's terms apply.</li>
+<li><strong>Backup:</strong> “Make backup” writes all of the app's data, with logos, receipt photos and the log, into a file encrypted with a password you choose (AES-256). You save the file with Android's save dialog or hand it to the share sheet; you decide where. We do not know your password and cannot open a backup without it. “Restore backup” reads such a file, which you choose in Android's file picker, on the device.</li>
+<li><strong>Text recognition (ML Kit):</strong> usage and diagnostic data to Google, not the photo and not its text (see “Receipt photos and the camera”).</li>
 <li><strong>Purchases:</strong> Pro is bought through Google Play (in-app purchase). Google handles the payment; we never see your card number or bank details. At Google Play we see orders with their order number, product, amount and country, and nothing from the app: no invoices, customers or amounts. Google Play's billing sends its own technical details to Google while doing so (device model, Android version, language, country and network type). Google's privacy policy: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a></li>
 <li><strong>Checking and restoring Pro:</strong> for this the app uses <strong>RevenueCat</strong> (RevenueCat, Inc., USA), a service that processes this data on our behalf. The app contacts RevenueCat when it starts and when you view, buy or restore Pro. RevenueCat receives:
 <ul>
@@ -53,13 +64,13 @@ li{margin:.25em 0}
 
 <h2>What the app does not do</h2>
 <ul>
-<li>No account, no sign-in, no server of ours. The app makes no network connections of its own except to Google and RevenueCat for purchases.</li>
-<li>No analytics, advertising or tracking tools, no advertising identifier. RevenueCat is not an analytics tool, but it is a third party that receives the purchase data described above.</li>
-<li>No access to location, camera, microphone, photos or contacts.</li>
+<li>No account, no sign-in, no server of ours. The app makes no network connections of its own except to Google and RevenueCat for purchases; in addition, ML Kit sends Google the usage data described above.</li>
+<li>No advertising or tracking tools, no advertising identifier, no analytics tools of our own. RevenueCat is not an analytics tool, but it is a third party that receives the purchase data described above; ML Kit sends Google the usage data described above.</li>
+<li>No permission for location, camera, microphone, photos or contacts. The app gets a photo only when you take it with the camera app or choose it in the photo picker.</li>
 </ul>
 
 <h2>Legal basis and your rights (GDPR)</h2>
-<p>The app processes the data in it for you, on your device; we do not receive it. We process the purchase data at RevenueCat to perform the contract when you buy Pro (Art. 6(1)(b) GDPR). The transfer to the USA is based on the European Commission's standard contractual clauses. If you email us, we process your email on the basis of our legitimate interest in replying to you (Art. 6(1)(f) GDPR).</p>
+<p>The app processes the data in it for you, on your device; we do not receive it. We process the purchase data at RevenueCat to perform the contract when you buy Pro (Art. 6(1)(b) GDPR). The app uses ML Kit's text recognition so that you do not have to type receipts; the usage data ML Kit sends while doing so is processed by Google (Art. 6(1)(f) GDPR, our legitimate interest in text recognition that runs on the device). The transfer to the USA is based on the European Commission's standard contractual clauses. If you email us, we process your email on the basis of our legitimate interest in replying to you (Art. 6(1)(f) GDPR).</p>
 <p>You have the right to access, rectification, erasure, restriction of processing, data portability and to object. To use these rights, write to the address below. You can also complain to a supervisory authority: in Sweden the Integritetsskyddsmyndigheten (IMY), in Germany the data protection authority of your federal state.</p>
 
 <h2>Changes</h2>
